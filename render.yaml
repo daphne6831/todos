@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: daphne-todos
+    env: node
+    region: singapore
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    # 👇 在這裡加上環境變數來指定 Node 版本
+    envVars:
+      - key: NODE_VERSION
+        value: 20.x.0
